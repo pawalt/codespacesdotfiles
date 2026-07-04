@@ -1,0 +1,93 @@
+{
+  "workbench.colorTheme": "Gruvbox Dark (Medium)",
+
+  "editor.minimap.enabled": false,
+  "editor.hideCursorInOverviewRuler": true,
+  "editor.overviewRulerBorder": false,
+  "editor.lineNumbers": "relative",
+
+  "workbench.editor.showTabs": "single",
+  "window.density.editorTabHeight": "compact",
+  "workbench.editor.tabSizingFixedMinWidth": 100,
+
+  "breadcrumbs.enabled": true,
+  "explorer.autoReveal": false,
+  "files.autoSave": "onFocusChange",
+
+  "vim.useSystemClipboard": true,
+  "vim.hlsearch": true,
+
+  "vim.normalModeKeyBindingsNonRecursive": [
+    {
+      "before": ["<Space>", "w", "v"],
+      "commands": ["workbench.action.splitEditor"]
+    },
+    {
+      "before": ["<Space>", "w", "s"],
+      "commands": ["workbench.action.splitEditorDown"]
+    },
+    {
+      "before": ["<Space>", "w", "c"],
+      "commands": ["workbench.action.closeEditorsInGroup"]
+    },
+    {
+      "before": ["<Space>", "w", "o"],
+      "commands": ["workbench.action.closeEditorsInOtherGroups"]
+    },
+
+    {
+      "before": ["<Space>", "h"],
+      "after": ["<C-w>", "<C-h>"]
+    },
+    {
+      "before": ["<Space>", "j"],
+      "after": ["<C-w>", "<C-j>"]
+    },
+    {
+      "before": ["<Space>", "k"],
+      "after": ["<C-w>", "<C-k>"]
+    },
+    {
+      "before": ["<Space>", "l"],
+      "after": ["<C-w>", "<C-l>"]
+    },
+
+    {
+      "before": ["J"],
+      "after": ["2", "0", "j"]
+    },
+    {
+      "before": ["K"],
+      "after": ["2", "0", "k"]
+    },
+
+    {
+      "before": ["H"],
+      "commands": ["workbench.action.navigateBack"]
+    },
+    {
+      "before": ["L"],
+      "commands": ["workbench.action.navigateForward"]
+    },
+
+    {
+      "before": ["<Space>", "a", "f"],
+      "commands": ["workbench.action.findInFiles"]
+    },
+    {
+      "before": ["<Space>", "a", "s"],
+      "commands": ["workbench.action.showAllSymbols"]
+    },
+    {
+      "before": ["<Space>", "a", "t"],
+      "commands": ["workbench.action.terminal.toggleTerminal"]
+    },
+    {
+      "before": ["<Space>", "a", "p"],
+      "commands": [
+        "workbench.files.action.showActiveFileInExplorer",
+        "workbench.files.action.focusFilesExplorer"
+      ]
+    }
+  ]
+}
